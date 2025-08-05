@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Zaara Asif | Web Development Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="contact-container">
+    <div class="contact-info">
+      <div class="info-header">
+        <div class="logo">
+          <i class="fas fa-code"></i>
+          <h1>Zara Asif</h1>
+        </div>
+        <h2>Web Development Services</h2>
+        <p class="tagline">Building digital experiences that connect Karachi to the world</p>
+      </div>
+      
+      <div class="info-box">
+        <div class="info-item">
+          <i class="fas fa-globe"></i>
+          <div>
+            <h3>Service Area</h3>
+            <p>Karachi, Pakistan<br>Worldwide Remote Services</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h3>Email Me</h3>
+            <p>asifzaaraa333@gmail.com</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h3>Call/WhatsApp</h3>
+            <p>+92 335 1267999</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="services">
+        <h3>Services Offered</h3>
+        <ul>
+          <li><i class="fas fa-check"></i> Custom Website Development</li>
+          <li><i class="fas fa-check"></i> E-Commerce Solutions</li>
+          <li><i class="fas fa-check"></i> Responsive Web Design</li>
+          <li><i class="fas fa-check"></i> WordPress Development</li>
+          <li><i class="fas fa-check"></i> Web Application Development</li>
+        </ul>
+      </div>
+      
+      <div class="social-links">
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    
+    <div class="form-container">
+      <div class="form-image">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Web Development">
+        <div class="image-overlay">
+          <h3>Let's Build Something Amazing</h3>
+          <p>Get a free consultation for your project</p>
+        </div>
+      </div>
+      <form id="contactForm">
+        <h2>Project Inquiry</h2>
+        <p class="form-intro">Fill out the form and I'll get back to you within 24 hours</p>
+        
+        <div class="form-group">
+          <input type="text" id="fullname" placeholder=" " required />
+          <label for="fullname">Your Name</label>
+          <i class="fas fa-user"></i>
+        </div>
+        
+        <div class="form-group">
+          <input type="email" id="email" placeholder=" " required />
+          <label for="email">Email Address</label>
+          <i class="fas fa-envelope"></i>
+        </div>
+        
+        <div class="form-group">
+          <input type="text" id="subject" placeholder=" " required />
+          <label for="subject">Project Type</label>
+          <i class="fas fa-tag"></i>
+        </div>
+        
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder=" " required></textarea>
+          <label for="message">Project Details</label>
+          <i class="fas fa-comment-dots"></i>
+        </div>
+        
+        <div class="form-group budget">
+          <label for="budget">Project Budget (USD)</label>
+          <select id="budget">
+            <option value="">Select budget range</option>
+            <option value="500-1000">$500 - $1,000</option>
+            <option value="1000-3000">$1,000 - $3,000</option>
+            <option value="3000-5000">$3,000 - $5,000</option>
+            <option value="5000+">$5,000+</option>
+          </select>
+        </div>
+        
+        <button type="submit">
+          <span>Send Inquiry</span>
+          <i class="fas fa-paper-plane"></i>
+        </button>
+        <p id="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
